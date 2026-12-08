@@ -8,6 +8,7 @@ class OpensearchAT350 < Formula
   depends_on "cmake" => :build
   depends_on "gcc" => :build
   depends_on "libomp"
+  depends_on :macos
   depends_on "openjdk@25"
 
   conflicts_with "opensearch", because: "both install the same binaries and share config and data paths"
